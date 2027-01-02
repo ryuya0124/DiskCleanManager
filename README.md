@@ -1,5 +1,8 @@
 # DiskCleanManager 🚀
 
+[![GitHub stars](https://img.shields.io/github/stars/ryuya0124/DiskCleanManager?style=flat-square&color=e0a500)](https://github.com/ryuya0124/DiskCleanManager/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/ryuya0124/DiskCleanManager?style=flat-square&color=007ec6)](https://github.com/ryuya0124/DiskCleanManager/commits/master)
+
 Windows 向けモダン・高速ディスク容量最適化 ＆ キャッシュクリーンアップツール
 
 **WinUI 3 (Windows App SDK)** と **.NET 9** で構築されたディスク管理ユーティリティです。
